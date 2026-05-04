@@ -1,0 +1,151 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-color: rgb(203, 255, 255);
+    font-family: Arial, sans-serif;
+}
+
+/* Homepage section */
+#Homepage {
+    width: 100%;
+}
+
+/* Navbar */
+.mainbox {
+    background-color: rgb(62, 123, 255);
+    border-bottom: 2px solid black;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* Logo */
+.innerbox img {
+    margin: 2;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.innerbox a:hover {
+    color: rgb(0, 0, 0);
+}
+
+
+/* Navigation */
+.anotherbox {
+    display: flex;
+    gap: 30px;
+}
+
+/* Links */
+.anotherbox a {
+    text-decoration: none;
+    color: rgb(117, 89, 200);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.anotherbox a:hover {
+    color: white;
+}
+
+/* Hero Section */
+.master {
+    height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Hero content */
+.master-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.master-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.master-text button {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(62, 123, 255);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.master-text button:hover {
+    background-color: black;
+}
+
+
+
+
+/* last */
+
+/* Events Section */
+.Bookings {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Title */
+.Bookings h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    
+}
+
+/* Container holding the boxes */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    
+}
+
+.container a:hover {
+    color: rgb(0, 0, 0);
+}
+
+
+/* Individual boxes */
+.explore-box {
+    width: 250px;
+    height: 200px;
+    background-color: white;
+    border: 2px solid black;
+   
+    cursor: pointer;
+   
+
+    /* optional shadow for modern look */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+body {
+    background-image: url("./Screenshot\ 2026-04-27\ 123423.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
